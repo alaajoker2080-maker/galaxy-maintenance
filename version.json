@@ -1,7 +1,7 @@
 {
-    "version":  "1.3.0",
-    "url":  "https://github.com/alaajoker2080-maker/galaxy-maintenance/releases/download/v1.3.0/Galaxy3D-Maintenance-Setup-1.3.0.exe",
-    "sha256":  "560b2cfa1be2f5b527f524804eb22e6a0958c8109f97a4cc6d6b0ee768b34079",
-    "size":  127384795,
-    "notes":  "جديد: زر «إرسال واتساب» للتقرير، وكاش التعاريف والبرامج على فلاشة (ينزل مرة وحدة وينفع لكل الأجهزة)"
+    "version":  "1.3.1",
+    "url":  "https://github.com/alaajoker2080-maker/galaxy-maintenance/releases/download/v1.3.1/Galaxy3D-Maintenance-Setup-1.3.1.exe",
+    "sha256":  "1393a1a6952b67a7757fd8e0cc69733ddc262d63c5cd29e4b061eb6233069c6d",
+    "size":  127385455,
+    "notes":  "رسالة الواتساب صارت فيها التقرير كامل: المواصفات، نتائج فحص كل قطعة، المشاكل والحل، وخطوات التجهيز"
 }
