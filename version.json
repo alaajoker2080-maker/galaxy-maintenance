@@ -1,7 +1,7 @@
 {
-    "version":  "1.2.1",
-    "url":  "https://github.com/alaajoker2080-maker/galaxy-maintenance/releases/download/v1.2.1/Galaxy3D-Maintenance-Setup-1.2.1.exe",
-    "sha256":  "a27937fb67ac3142ca8278c4ce400356b73bc396d556951481cb31d7d1aede7c",
-    "size":  127381233,
-    "notes":  ""
+    "version":  "1.2.2",
+    "url":  "https://github.com/alaajoker2080-maker/galaxy-maintenance/releases/download/v1.2.2/Galaxy3D-Maintenance-Setup-1.2.2.exe",
+    "sha256":  "0bddde339ad588e494cd5797b239bee1a66442599cef7228b8a92e29f7e660c9",
+    "size":  127381201,
+    "notes":  "إصلاح: زر «تحديث الآن» صار يطلب صلاحية المسؤول بدل ما يطلّع خطأ"
 }
