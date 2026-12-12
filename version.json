@@ -1,7 +1,7 @@
 {
-    "version":  "1.3.1",
-    "url":  "https://github.com/alaajoker2080-maker/galaxy-maintenance/releases/download/v1.3.1/Galaxy3D-Maintenance-Setup-1.3.1.exe",
-    "sha256":  "1393a1a6952b67a7757fd8e0cc69733ddc262d63c5cd29e4b061eb6233069c6d",
-    "size":  127385455,
-    "notes":  "رسالة الواتساب صارت فيها التقرير كامل: المواصفات، نتائج فحص كل قطعة، المشاكل والحل، وخطوات التجهيز"
+    "version":  "1.4.0",
+    "url":  "https://github.com/alaajoker2080-maker/galaxy-maintenance/releases/download/v1.4.0/Galaxy3D-Maintenance-Setup-1.4.0.exe",
+    "sha256":  "340f2e9c44011f30d669db465cec8f6b4e016581708353cf473a01d31a3e39f6",
+    "size":  127116544,
+    "notes":  "واجهة جديدة بصور القطع، تحليل الشاشة الزرقاء، تصليح ويندوز بزر، شهادة الجهاز المستعمل، تفعيل ويندوز الرسمي، وإصلاح توقف قارئ الحرارة."
 }
