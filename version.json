@@ -1,7 +1,7 @@
 {
-    "version":  "1.4.0",
-    "url":  "https://github.com/alaajoker2080-maker/galaxy-maintenance/releases/download/v1.4.0/Galaxy3D-Maintenance-Setup-1.4.0.exe",
-    "sha256":  "340f2e9c44011f30d669db465cec8f6b4e016581708353cf473a01d31a3e39f6",
-    "size":  127116544,
-    "notes":  "واجهة جديدة بصور القطع، تحليل الشاشة الزرقاء، تصليح ويندوز بزر، شهادة الجهاز المستعمل، تفعيل ويندوز الرسمي، وإصلاح توقف قارئ الحرارة."
+    "version":  "1.5.0",
+    "url":  "https://github.com/alaajoker2080-maker/galaxy-maintenance/releases/download/v1.5.0/Galaxy3D-Maintenance-Setup-1.5.0.exe",
+    "sha256":  "851c10b15eb5b064c8eef6b89608aa4fad5b30655583ae4d50cd4dde445e7553",
+    "size":  130562867,
+    "notes":  "صفحة تعاريف جديدة: قائمة وحدة من الشركة وصانع القطعة ومايكروسوفت، نقطة استعادة قبل التنصيب، لابتوبات Dell و HP و Lenovo، البايوس مع تحسيناته بالعربي، منع ويندوز يبدّل التعاريف، شيل تعريف كارت قديم، إرجاع نسخة احتياطية، وتنصيب PawnIO تلقائياً"
 }
